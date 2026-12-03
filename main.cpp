@@ -31,22 +31,19 @@ void text_contains() {
     (void)found;
 }
 
-void bit_flip() {
-    unsigned int n = 0b1100u;
-    unsigned int flipped = n ^ 0b1111u;
-    (void)flipped;
-}
-
 extern "C" int cedar_haven();
-extern "C" void brisk_ripple();
-extern "C" void serene_thicket();
+extern "C" void verdant_grove();
+extern "C" void amber_thorn();
+extern "C" void hidden_hollow();
+extern "C" void radiant_kite();
 
 int main() {
     square_value();
     fibonacci_step();
     text_contains();
-    bit_flip();
-    brisk_ripple();
-    serene_thicket();
+    verdant_grove();
+    amber_thorn();
+    hidden_hollow();
+    radiant_kite();
     return cedar_haven();
 }
